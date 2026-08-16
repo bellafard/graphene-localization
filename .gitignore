@@ -1,0 +1,34 @@
+# ---------------------------------------------------------------------------
+# Track source, analysis, the demo, small sample data, and the figures.
+# Reference papers, old scratch versions, and binaries stay local.
+# ---------------------------------------------------------------------------
+
+# Reference papers / large documents kept locally, not on GitHub
+Papers/
+*.pdf
+*.graffle
+*.xlsx
+
+# Superseded scratch versions and throwaway files
+old/
+trash/
+
+# Old per-run data and plots (regenerate with `make figures`)
+gma_vs_n_*.dat
+gma_vs_n_*.gp
+gma_vs_n_*.pdf
+lyapunov_m*.dat
+
+# Build artifacts and binaries
+bin/
+a.out
+*.o
+hcl
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
